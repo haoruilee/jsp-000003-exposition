@@ -21,7 +21,7 @@ Staged local **Exposition (20% MathDB pilot track)** package for **JSP-000003 ·
 ## Manual release and submission checklist
 
 1. Review [EXPOSITION.md](EXPOSITION.md) and confirm contributor details (`@haoruilee`).
-2. Publish this directory to a public GitHub repository, create an immutable release tag, and record the full 40-character commit SHA and UTC publication date.
+2. Published release [`v1.0.0`](https://github.com/haoruilee/jsp-000003-exposition/releases/tag/v1.0.0) (`immutable: true`, commit `5afa22062a5fa6708d02e524f2ed9400a6d0d1b3`, `2026-12-25T01:35:27Z`).
 3. Confirm release metadata in [MATHDB_SUBMISSION_PACKET.md](MATHDB_SUBMISSION_PACKET.md) matches `v1.0.0` (`immutable: true`).
 4. Submit manually in a browser via [MathDB #315850](https://mathdb.com/p/315850/birch-and-swinnerton-dyer-conjecture) (automated `curl` hits a Cloudflare `403` challenge; do not bypass it). Official prize-team coordination email: `thejustinsunprize@hejustinsun.com`.
 5. Keep private identity, contact, and payment information strictly out of public GitHub issues and MathDB pages.
