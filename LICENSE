@@ -1,0 +1,43 @@
+Dual License & AI Disclosure — jsp-000003-exposition
+=====================================================
+
+1. Original exposition prose and documentation (CC BY 4.0)
+----------------------------------------------------------
+Unless otherwise noted, all original prose, tables, diagrams, and
+documentation in this repository (README.md, EXPOSITION.md, SOURCES.md,
+MATHDB_SUBMISSION_PACKET.md) are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit, provide a link to the
+license, and indicate if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+2. Quoted Lean code and upstream excerpts (Apache-2.0)
+------------------------------------------------------
+Quoted Lean 4 code excerpts reproduced from:
+  - openai/math (commit 25d68c071b4859f800ddbe07a3d51f37830104d2)
+    Copyright (c) 2026 OpenAI. Licensed under Apache License 2.0.
+  - google-deepmind/formal-conjectures
+    (commit 6d4b1f312c615f635929deee443bc13ca01d6110)
+    Copyright 2026 The Formal Conjectures Authors.
+    Licensed under Apache License 2.0.
+  - leanprover-community/mathlib4
+    (commit d13f23b723b8a846827a245b89c10fc7d3f11612, tag v4.34.1)
+    Licensed under Apache License 2.0.
+
+remain under the Apache License, Version 2.0:
+https://www.apache.org/licenses/LICENSE-2.0
+
+3. Attribution and AI disclosure
+--------------------------------
+- Upstream proof & formalization source (openai/math): OpenAI states in
+  README.md that its manuscripts and Lean formalizations were produced by an
+  unnamed internal OpenAI model.
+- Independent Lean verification (https://math.mit.edu/~drew/openai-bsd/):
+  Credited to Andrew Sutherland (MIT), with Claude Code.
+- This exposition package: AI-assisted in drafting, primary-source retrieval,
+  Lean/citation alignment, and structuring for @haoruilee. No claim is made
+  to original mathematical proof authorship, Lean formalization authorship,
+  or independent human peer review of OpenAI's manuscript.
